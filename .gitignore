@@ -1,0 +1,16 @@
+# Environment variables (secret keys)
+backend/.env
+
+# Python virtual environment & cache
+backend/venv/
+__pycache__/
+*.pyc
+
+# Generated RAG artifacts and local PDFs
+backend/data/
+backend/chroma_db/
+backend/documents/*.pdf
+
+# Node modules & build output
+frontend/node_modules/
+frontend/dist/

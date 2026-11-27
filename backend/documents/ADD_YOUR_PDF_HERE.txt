@@ -1,0 +1,2 @@
+Put a text-based PDF here named sample.pdf (or upload any PDF directly from the web UI).
+
